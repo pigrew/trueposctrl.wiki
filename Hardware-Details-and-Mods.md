@@ -21,6 +21,8 @@ Also, cut the 5V track between the USB connector and the tee that goes to Vreg a
 
 [[images/us-vbus.jpg]]
 
+A third (optional) change is to provide power the the Vbat pin, [as dictated by ST Micro](http://www.st.com/content/ccc/resource/technical/document/application_note/6c/a3/24/49/a5/d4/4a/db/CD00164185.pdf/files/CD00164185.pdf/jcr:content/translations/en.CD00164185.pdf). To make this change, add a jumper between VBAT and V33. Also, a 100 nF decoupling capacitor should be added close to the micro by scratching off the solder mask.
+
 # Display Modifications
 
 For the I<sup>2</sup>C display, replace the pull-ups (likely 10kΩ) with between 1.5kΩ and 2.5kΩ:
