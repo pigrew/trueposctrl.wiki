@@ -21,7 +21,9 @@ Also, cut the 5V track between the USB connector and the tee that goes to Vreg a
 
 [[images/us-vbus.jpg]]
 
-A third (optional) change is to provide power the the Vbat pin, [as dictated by ST Micro](http://www.st.com/content/ccc/resource/technical/document/application_note/6c/a3/24/49/a5/d4/4a/db/CD00164185.pdf/files/CD00164185.pdf/jcr:content/translations/en.CD00164185.pdf). To make this change, add a jumper between VBAT and V33. Also, a 100 nF decoupling capacitor should be added close to the micro by scratching off the solder mask.
+A third (optional) change is to provide power the the Vbat pin, [as suggested by ST Micro](http://www.st.com/content/ccc/resource/technical/document/application_note/6c/a3/24/49/a5/d4/4a/db/CD00164185.pdf/files/CD00164185.pdf/jcr:content/translations/en.CD00164185.pdf). To make this change, add a jumper between VBAT and V33. Also, a 100 nF decoupling capacitor should be added close to the micro by scratching off the solder mask. I used a 0402 size cap, and some wirewrap wire. It would be easier to add wire between VBAT and V33 header pins.
+
+[[images/Vbat mod.jpg]]
 
 # Display Modifications
 
