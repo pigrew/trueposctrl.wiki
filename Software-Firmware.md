@@ -13,4 +13,4 @@
 5. Run it in debug mode to flash the MCU.
    * You have to set BOOT0 and BOOT1 to 0/LOW on the board for it to run properly.
    * If you have weird firmware on your board that disables JTAG, you may have to set BOOT0 to 1/HIGH, to get it to flash. But, then you'll have to let it back to low.
-* You may need to change the debug configuration to reset using software.
+   * You may need to change the debug configuration to reset using software.
