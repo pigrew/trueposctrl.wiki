@@ -5,8 +5,8 @@
 3. TruePosition GPSDO
 4. 0603-sized resistors: (1) 1.5kΩ resistor, and (2) between 1.5kΩ and 2.5kΩ  (I'm using 2.2kΩ)
 5. Power sources
-   a. 12Vdc for the TruePosition board (>= 1A, 2A suggested)
-   b. 3.3Vdc for the controller
+   1. 12Vdc for the TruePosition board (>= 1A, 2A suggested)
+   2. 3.3Vdc for the controller
 
 # Modifications to blue-pill board
 
