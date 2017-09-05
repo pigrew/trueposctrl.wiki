@@ -4,6 +4,7 @@
 2. 0.96" 128x64 OLED, based on the SSD1306 chipset, which uses the chipset's internal DC-DC converter (code changes are required if you see an inductor on it)
 3. TruePosition GPSDO
 4. 0603-sized resistors: (1) 1.5kΩ resistor, and (2) between 1.5kΩ and 2.5kΩ  (I'm using 2.2kΩ)
+4. (optional) 0402-sized 100nF decoupling capacitor for Vbat.
 5. Power sources
    1. 12Vdc for the TruePosition board (>= 1A, 2A suggested)
    2. 3.3Vdc or 5V for the controller/display
